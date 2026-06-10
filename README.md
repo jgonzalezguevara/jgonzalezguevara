@@ -90,13 +90,6 @@ Always learning and improving skills around:
 
 ---
 
-## Featured Technical Content
-
-- Linux troubleshooting and server reviews: https://desdeelservidor.es/entradas/revisar-servidor-linux-cuando-falla.html
-- Kubernetes troubleshooting before blaming the cluster: https://desdeelservidor.es/entradas/kubernetes-antes-de-culpar.html
-- Linux secure baseline and hardening: https://desdeelservidor.es/guias/linux-secure-baseline-hardening.html
-- SUSE Multi-Linux Manager and Salt baseline: https://desdeelservidor.es/entradas/registrar-minions-suma.html
-- Technical projects and labs: https://desdeelservidor.es/proyectos.html
 
 ## Featured Technical Content
 
