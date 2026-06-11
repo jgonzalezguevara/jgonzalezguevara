@@ -1,23 +1,21 @@
-# Jose Gonzalez
+# José González
 
-Linux Systems Engineer | Kubernetes | Platform Engineering | Automation | Observability | Enterprise Infrastructure
+Systems Engineer especializado en Linux, Kubernetes, Platform Engineering, automatización, observabilidad e infraestructura empresarial.
 
-Linux Systems Engineer focused on enterprise infrastructure, Kubernetes platforms and automation.
+Trabajo con entornos Linux, virtualización, monitorización, automatización, troubleshooting y operación Day-2, con experiencia práctica en SUSE, RKE2, VMware, Proxmox, Zabbix y plataformas de infraestructura.
 
-Experienced in Linux environments, virtualization, observability and Day-2 operations, with strong hands-on background across SUSE, RKE2, VMware, monitoring and infrastructure troubleshooting.
-
-Passionate about real-world operations, platform reliability and building scalable, maintainable environments inspired by enterprise and edge computing scenarios.
+Mi enfoque es práctico: infraestructura real, operación real y documentación útil para resolver problemas técnicos en entornos reales.
 
 ---
 
-## Technologies & Platforms
+## Tecnologías y plataformas
 
 * Linux
 * Kubernetes
 * RKE2
 * Rancher
 * SUSE Linux Enterprise
-* SUSE Multi-Linux Manager (SUMA)
+* SUSE Multi-Linux Manager
 * VMware
 * Proxmox
 * Docker
@@ -30,110 +28,114 @@ Passionate about real-world operations, platform reliability and building scalab
 
 ---
 
-## Areas of Interest
+## Áreas de interés
 
-* Kubernetes Operations
+* Operación de Kubernetes
 * Platform Engineering
-* Infrastructure Automation
-* Linux Administration
-* Observability
-* Enterprise Architecture
+* Automatización de infraestructura
+* Administración Linux
+* Observabilidad
+* Arquitectura de infraestructura
 * Edge Computing
-* High Availability
-* Disaster Recovery
+* Alta disponibilidad
+* Recuperación ante desastres
 * Infrastructure as Code
 
 ---
 
-## Featured Projects
+## Proyectos destacados
 
 ### RKE2 Enterprise Bootstrap
 
-Enterprise-oriented RKE2 deployment structure including bootstrap scripts, configuration examples, troubleshooting documentation and operational guidance.
+Estructura base para despliegues RKE2 con enfoque enterprise, scripts de arranque, ejemplos de configuración, documentación operativa y troubleshooting.
 
 ### Zabbix Observability Kit
 
-Collection of monitoring templates, operational checks and observability examples focused on real infrastructure environments.
+Material práctico relacionado con monitorización, observabilidad, alertas útiles y operación real de sistemas Linux.
 
 ### Terraform Proxmox Lab
 
-Infrastructure as Code examples for automated virtual machine provisioning using Terraform and Proxmox.
+Ejemplos de Infrastructure as Code para aprovisionamiento automatizado de máquinas virtuales con Terraform y Proxmox.
 
 ### Backup Script
 
-Practical backup automation scripts designed for Linux systems and small infrastructure environments.
+Script práctico de backups para sistemas Linux y pequeños entornos de infraestructura.
+
 ### Linux Troubleshooting Playbook
 
-Practical Linux troubleshooting procedures, operational diagnostics and incident response checklists used in real environments.
+Procedimientos prácticos de troubleshooting Linux, diagnóstico operativo y revisión de incidencias reales.
 
+### Bash Book Examples
 
----
-
-## Current Focus
-
-Currently working on:
-
-* Kubernetes platforms
-* RKE2 operations
-* SUSE technologies
-* Infrastructure automation
-* Enterprise Linux environments
-* Observability and monitoring
-* Edge computing architectures
+Ejemplos prácticos de Bash relacionados con automatización Linux, backups, cron, monitorización y tareas operativas.
 
 ---
 
-## Certifications and Continuous Learning
+## En qué estoy trabajando ahora
 
-Always learning and improving skills around:
+Actualmente estoy centrado en:
 
-* Kubernetes
-* Linux
-* Cloud technologies
-* Automation
-* Security
-* Enterprise infrastructure
+* Plataformas Kubernetes
+* Operación de RKE2
+* Tecnologías SUSE
+* Automatización de infraestructura
+* Entornos Linux empresariales
+* Observabilidad y monitorización
+* Arquitecturas Edge
+* Documentación técnica práctica
 
 ---
 
+## Certificaciones y aprendizaje continuo
 
-## Featured Technical Content
+Trabajo de forma continua en formación relacionada con Linux, Kubernetes, automatización, cloud, observabilidad, seguridad y administración de sistemas.
 
-- Linux troubleshooting and server reviews: https://desdeelservidor.es/entradas/revisar-servidor-linux-cuando-falla.html
-- Kubernetes troubleshooting before blaming the cluster: https://desdeelservidor.es/entradas/kubernetes-antes-de-culpar.html
-- Linux secure baseline and hardening: https://desdeelservidor.es/guias/linux-secure-baseline-hardening.html
-- SUSE Multi-Linux Manager and Salt baseline: https://desdeelservidor.es/entradas/registrar-minions-suma.html
-- Technical projects and labs: https://desdeelservidor.es/proyectos.html
+---
 
-## Connect with Me
+## Contenido técnico
+
+### Desde el Servidor
+
+https://desdeelservidor.es
+
+### Biblioteca técnica
+
+Libros prácticos sobre Linux, Bash, Docker, Podman, Zabbix, Vaultwarden, automatización y tratamiento de datos:
+
+https://desdeelservidor.es/biblioteca-linux-devops.html
+
+### Formación
+
+Formación práctica sobre Linux, troubleshooting, automatización e infraestructura:
+
+https://desdeelservidor.es/formacion.html
+
+### Newsletter
+
+Contenido técnico sobre Linux, Kubernetes, monitorización y operación de plataformas:
+
+https://desdeelservidor.es/newsletter.html
+
+### Autor
+
+https://desdeelservidor.es/autor-jose-gonzalez.html
+
+---
+
+## Contacto
 
 LinkedIn:
 
-[www.linkedin.com/in/jose-gonzalez-ladron-de-guevara](http://www.linkedin.com/in/jose-gonzalez-ladron-de-guevara)
-
-Website:
-
-https://desdeelservidor.es
+https://www.linkedin.com/in/josegonzalezladrondeguevara
 
 GitHub:
 
 https://github.com/jgonzalezguevara
 
+Web:
+
+https://desdeelservidor.es
+
 ---
 
-*"Real infrastructure, real operations, real troubleshooting."*
-
-
-## Más recursos
-
-📚 Biblioteca Linux y DevOps  
-https://desdeelservidor.es/biblioteca-linux-devops.html
-
-👨‍💻 Sobre el autor  
-https://desdeelservidor.es/autor-jose-gonzalez.html
-
-🎓 Formación Linux y Troubleshooting  
-https://desdeelservidor.es/formacion.html
-
-📰 Newsletter Linux y Sistemas  
-https://desdeelservidor.es/newsletter.html
+*"Infraestructura real, operación real y troubleshooting real."*
