@@ -1,5 +1,7 @@
 # Jose Gonzalez
 
+Linux Systems Engineer | Kubernetes | Platform Engineering | Automation | Observability | Enterprise Infrastructure
+
 Linux Systems Engineer focused on enterprise infrastructure, Kubernetes platforms and automation.
 
 Experienced in Linux environments, virtualization, observability and Day-2 operations, with strong hands-on background across SUSE, RKE2, VMware, monitoring and infrastructure troubleshooting.
@@ -117,3 +119,17 @@ https://github.com/jgonzalezguevara
 
 *"Real infrastructure, real operations, real troubleshooting."*
 
+
+## Más recursos
+
+📚 Biblioteca Linux y DevOps  
+https://desdeelservidor.es/biblioteca-linux-devops.html
+
+👨‍💻 Sobre el autor  
+https://desdeelservidor.es/autor-jose-gonzalez.html
+
+🎓 Formación Linux y Troubleshooting  
+https://desdeelservidor.es/formacion.html
+
+📰 Newsletter Linux y Sistemas  
+https://desdeelservidor.es/newsletter.html
