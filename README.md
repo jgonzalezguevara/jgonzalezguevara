@@ -62,6 +62,10 @@ Infrastructure as Code examples for automated virtual machine provisioning using
 ### Backup Script
 
 Practical backup automation scripts designed for Linux systems and small infrastructure environments.
+### Linux Troubleshooting Playbook
+
+Practical Linux troubleshooting procedures, operational diagnostics and incident response checklists used in real environments.
+
 
 ---
 
