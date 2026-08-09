@@ -1,141 +1,206 @@
 # José González
 
-Systems Engineer especializado en Linux, Kubernetes, Platform Engineering, automatización, observabilidad e infraestructura empresarial.
+### Platform Engineer · Linux · Kubernetes · Infrastructure Automation
 
-Trabajo con entornos Linux, virtualización, monitorización, automatización, troubleshooting y operación Day-2, con experiencia práctica en SUSE, RKE2, VMware, Proxmox, Zabbix y plataformas de infraestructura.
+Systems Engineer with 20+ years of experience working with Linux systems, infrastructure, automation and enterprise platforms.
 
-Mi enfoque es práctico: infraestructura real, operación real y documentación útil para resolver problemas técnicos en entornos reales.
+My current focus is **Platform Engineering, Kubernetes, Linux infrastructure and automation**, combining hands-on operations with infrastructure analysis, architecture, troubleshooting and technical documentation.
 
----
-
-## Tecnologías y plataformas
-
-* Linux
-* Kubernetes
-* RKE2
-* Rancher
-* SUSE Linux Enterprise
-* SUSE Multi-Linux Manager
-* VMware
-* Proxmox
-* Docker
-* Git
-* Terraform
-* Ansible
-* Zabbix
-* Prometheus
-* Grafana
+I build things to solve real infrastructure problems: deployment tooling, operational playbooks, automation, observability, migration tooling and reproducible labs.
 
 ---
 
-## Áreas de interés
+## 🧭 What I work with
 
-* Operación de Kubernetes
-* Platform Engineering
-* Automatización de infraestructura
-* Administración Linux
-* Observabilidad
-* Arquitectura de infraestructura
-* Edge Computing
-* Alta disponibilidad
-* Recuperación ante desastres
-* Infrastructure as Code
+**Platforms & Containers**
 
----
+`Kubernetes` · `RKE2` · `K3s` · `Rancher` · `Harvester` · `Docker`
 
-## Proyectos destacados
+**Linux & Enterprise Infrastructure**
 
-### RKE2 Enterprise Bootstrap
+`SUSE Linux Enterprise` · `SUSE Multi-Linux Manager` · `Linux` · `VMware` · `Proxmox`
 
-Estructura base para despliegues RKE2 con enfoque enterprise, scripts de arranque, ejemplos de configuración, documentación operativa y troubleshooting.
+**Automation & Infrastructure as Code**
 
-### Zabbix Observability Kit
+`Ansible` · `Terraform` · `Salt` · `Python` · `Bash` · `Git`
 
-Material práctico relacionado con monitorización, observabilidad, alertas útiles y operación real de sistemas Linux.
+**Observability**
 
-### Terraform Proxmox Lab
+`Zabbix` · `Prometheus` · `Grafana`
 
-Ejemplos de Infrastructure as Code para aprovisionamiento automatizado de máquinas virtuales con Terraform y Proxmox.
+**Cloud & Infrastructure**
 
-### Backup Script
-
-Script práctico de backups para sistemas Linux y pequeños entornos de infraestructura.
-
-### Linux Troubleshooting Playbook
-
-Procedimientos prácticos de troubleshooting Linux, diagnóstico operativo y revisión de incidencias reales.
-
-### Bash Book Examples
-
-Ejemplos prácticos de Bash relacionados con automatización Linux, backups, cron, monitorización y tareas operativas.
+`AWS` · `Networking` · `Virtualization` · `High Availability` · `Edge Computing`
 
 ---
 
-## En qué estoy trabajando ahora
+# 🚀 Featured Projects
 
-Actualmente estoy centrado en:
+## SiteForge — Website Migration Toolkit
 
-* Plataformas Kubernetes
-* Operación de RKE2
-* Tecnologías SUSE
-* Automatización de infraestructura
-* Entornos Linux empresariales
-* Observabilidad y monitorización
-* Arquitecturas Edge
-* Documentación técnica práctica
+Professional open-source toolkit for analysing, validating and preparing website migrations.
+
+Built in Python with a complete CLI, crawler, validation pipeline, migration mapping, website comparison and interactive HTML reporting dashboard.
+
+**Highlights**
+
+- Automated website crawling and discovery
+- File and content inventory
+- Link, resource, image and SEO validation
+- Migration route mapping
+- Website inventory comparison
+- Sitemap generation
+- Structured statistics
+- Interactive HTML dashboard
+- Automated testing with GitHub Actions
+- Cross-platform standalone binaries
+- Versioned GitHub Releases
+
+**Stack:** `Python` · `BeautifulSoup` · `Rich` · `PyYAML` · `GitHub Actions` · `PyInstaller`
+
+[View SiteForge](https://github.com/jgonzalezguevara/website-migration-toolkit) · [Latest Release](https://github.com/jgonzalezguevara/website-migration-toolkit/releases/latest)
 
 ---
 
-## Certificaciones y aprendizaje continuo
+## RKE2 Enterprise Bootstrap
 
-Trabajo de forma continua en formación relacionada con Linux, Kubernetes, automatización, cloud, observabilidad, seguridad y administración de sistemas.
+Bootstrap structure for deploying and operating RKE2 environments with an enterprise-oriented approach.
+
+Includes configuration examples, manifests, operational scripts and technical documentation intended to make Kubernetes deployments reproducible and easier to operate.
+
+**Focus:** `Kubernetes` · `RKE2` · `Rancher` · `Linux` · `Automation`
+
+[View repository](https://github.com/jgonzalezguevara/rke2-enterprise-bootstrap)
 
 ---
 
-## Contenido técnico
+## SUSE Multi-Linux Manager Baseline
 
-### Desde el Servidor
+Linux baseline automation project built around SUSE Multi-Linux Manager and Salt.
 
+Focused on repeatable configuration, Linux administration and enterprise infrastructure standardisation.
+
+**Focus:** `SUSE` · `Salt` · `Linux` · `Automation` · `Configuration Management`
+
+[View repository](https://github.com/jgonzalezguevara/suma-linux-baseline)
+
+---
+
+## Linux Troubleshooting Playbook
+
+Operational Linux troubleshooting knowledge base organised around real system areas:
+
+`CPU` · `Memory` · `Disk` · `Network` · `Logs` · `systemd` · `Incidents`
+
+Designed as a practical reference for diagnosing infrastructure problems systematically rather than relying on isolated commands.
+
+**Focus:** `Linux` · `Troubleshooting` · `Operations` · `Incident Analysis`
+
+[View repository](https://github.com/jgonzalezguevara/linux-troubleshooting-playbook)
+
+---
+
+## Zabbix Observability Kit
+
+Practical toolkit for deploying and operating Zabbix monitoring environments.
+
+Includes deployment resources, Agent 2 configuration, templates, dashboards, alerting examples and operational documentation.
+
+**Focus:** `Zabbix` · `Observability` · `Linux` · `Docker` · `Monitoring`
+
+[View repository](https://github.com/jgonzalezguevara/zabbix-observability-kit)
+
+---
+
+## Linux Enterprise Checklist
+
+Practical checks and scripts for reviewing Linux systems from an enterprise operations perspective.
+
+**Focus:** `Linux` · `Shell` · `Operations` · `Infrastructure`
+
+[View repository](https://github.com/jgonzalezguevara/linux-enterprise-checklist)
+
+---
+
+# 🧪 Labs & Technical Projects
+
+Not every repository here is intended to be a finished product. Some are deliberately maintained as laboratories, technical references or learning environments.
+
+### Terraform + Proxmox
+
+Infrastructure-as-Code experiments and deployment examples using Terraform with Proxmox VE.
+
+[terraform-proxmox-test](https://github.com/jgonzalezguevara/terraform-proxmox-test)
+
+### Bash Operations Examples
+
+Practical Bash examples covering backups, cron, logging, monitoring and Linux operational tasks.
+
+[bash-book-examples](https://github.com/jgonzalezguevara/bash-book-examples)
+
+---
+
+# 🔧 Engineering interests
+
+I am particularly interested in:
+
+- Platform Engineering
+- Kubernetes platform operations
+- Linux infrastructure
+- Infrastructure architecture
+- Infrastructure automation
+- Infrastructure as Code
+- Observability
+- Edge computing
+- Virtualization
+- High availability
+- Disaster recovery
+- Troubleshooting and incident analysis
+- Reproducible infrastructure
+- Technical documentation
+
+---
+
+# 📚 Continuous learning
+
+I continuously work on labs and technical projects around Linux, Kubernetes, cloud infrastructure, automation, observability and platform engineering.
+
+I use these repositories both to document what I learn and to turn that knowledge into reproducible tools, procedures and working implementations.
+
+---
+
+# ✍️ Desde el Servidor
+
+I also publish technical material focused on Linux, infrastructure and systems administration.
+
+**Website**  
 https://desdeelservidor.es
 
-### Biblioteca técnica
-
-Libros prácticos sobre Linux, Bash, Docker, Podman, Zabbix, Vaultwarden, automatización y tratamiento de datos:
-
+**Technical library**  
 https://desdeelservidor.es/biblioteca-linux-devops.html
 
-### Formación
-
-Formación práctica sobre Linux, troubleshooting, automatización e infraestructura:
-
+**Training**  
 https://desdeelservidor.es/formacion.html
 
-### Newsletter
-
-Contenido técnico sobre Linux, Kubernetes, monitorización y operación de plataformas:
-
+**Newsletter**  
 https://desdeelservidor.es/newsletter.html
 
-### Autor
-
+**Author profile**  
 https://desdeelservidor.es/autor-jose-gonzalez.html
 
 ---
 
-## Contacto
+# 📫 Contact
 
-LinkedIn:
-
+**LinkedIn**  
 https://www.linkedin.com/in/josegonzalezladrondeguevara
 
-GitHub:
-
+**GitHub**  
 https://github.com/jgonzalezguevara
 
-Web:
-
+**Website**  
 https://desdeelservidor.es
 
 ---
 
-*"Infraestructura real, operación real y troubleshooting real."*
+> Infrastructure should be understandable, reproducible and operable
